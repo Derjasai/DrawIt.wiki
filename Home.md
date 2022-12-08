@@ -42,3 +42,35 @@ Las funcionalidades de que tiene nuestro juego según su rol son:
 * El profesor debe aprobar los dos atributos de calidad de seguridad planteados.
 * Se debe implementar un ciclo de integración continua.
 * Se debe escanear el código por medio de SonarQube.
+
+## Atributos de calidad:
+* Disponibilidad:
+Se debe asegurar que la aplicación tiene una alta disponibilidad, para ello decidimos hacer uso del servicio de App Service que ofrece Azure, con el fin de que la aplicación pueda ser usada en cualquier plataforma o dispositivo, e implementar una infraestructura en la nube escalable y fiable.
+
+Fuente | Estímulo | Artefacto | Ambiente | Respuesta | Medida de respuesta
+-- | -- | -- | -- | -- | --
+Servicio donde se encuentra desplegada la aplicación | Despliegue de la aplicación | Proceso de despliegue del código | De ejecución | Utilización de App Service para un funcionamiento correcto | Tiempo de ejecución del servicio
+
+![image](https://user-images.githubusercontent.com/79550161/206378165-6f254373-a925-4f7d-9ef0-cfb4c95adc5f.png)
+
+* Mantenibilidad:
+Se debe garantizar la mantenibilidad de la aplicación, para ello implementamos una inspección continua del código estático de la aplicación por medio de la herramienta de SonarQube, que detecta errores y vulnerabilidades de seguridad. Se encuentra implementada dentro del ciclo de integración continua.
+
+Fuente | Estímulo | Artefacto | Ambiente | Respuesta | Medida de respuesta
+-- | -- | -- | -- | -- | --
+Código fuente de la aplicación | Despliegue de la aplicación | Proceso de análisis del código fuente | De despliegue | Inspección del código en la integración continua | Métricas de calidad para cada uno de los aspectos
+
+* Seguridad:
+1. Authenticate Actors: Se debe garantizar la táctica de seguridad para saber si una persona es quien dice ser, por medio de un Active Directory vamos a identificar si la persona que desea usar nuestra aplicación ya se encuentra registrada.
+
+Fuente | Estímulo | Artefacto | Ambiente | Respuesta | Medida de respuesta
+-- | -- | -- | -- | -- | --
+Usuario de la aplicación | Querer acceder a la aplicación sin estar registrado | La pantalla del Máster o del participante | De ejecución | No poder participar en la partida | Identificación desde el Active Directory
+
+2. Authorize Actors: Se debe asegurar el buen funcionamiento de la táctica de seguridad para verificar que una persona tenga los permisos necesarios para usar las diferentes funcionalidades de nuestra aplicación. Por medio de cookies vamos a guardar la información del usuario y se verificara constantemente si posee los permisos necesarios para usar alguna función.
+
+Fuente | Estímulo | Artefacto | Ambiente | Respuesta | Medida de respuesta
+-- | -- | -- | -- | -- | --
+Usuario de la aplicación | Intento de acceder a alguna función de la cual no posee permisos | Las funciones especificadas para el creador de la partida | De ejecución | Denegar el acceso a la funcionalidad querida | Identificación del usuario que desea utilizar una función no   permitida
+
+
