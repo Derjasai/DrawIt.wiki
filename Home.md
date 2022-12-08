@@ -29,3 +29,16 @@ Las funcionalidades de que tiene nuestro juego según su rol son:
 * Visualizar la pista: El participante podrá visualizar la pista dada por el creador de la partida si es el primero en oprimir el botón de Obtener pista.
 * Dibujar: La aplicación cuenta con un espacio para que el participante pueda dibujar por medio de puntos lo deseado.
 * Se una a una partida: Un usuario podrá unirse a una partida si tiene los permisos necesarios.
+
+## Supuestos:
+* Los usuarios poseen una conexión estable y veloz, evitando que se presenten inconsistencias por la latencia.
+* El usuario ya esta previamente registrado en el directorio de ingreso del juego, para determinar los permisos necesarios.
+
+## Restricciones:
+* Los servicios usados para la realización de la aplicación deben pertenecer a Microsoft Azure.
+* La aplicación debe cumplir con cada uno de los atributos de calidad especificados, uno de disponibilidad, dos de seguridad y uno de mantenibilidad.
+* La arquitectura planteada e implementada debe permitir escalar horizontalmente.
+* Al implementar la arquitectura se debe observar una separación física de los componentes.
+* El profesor debe aprobar los dos atributos de calidad de seguridad planteados.
+* Se debe implementar un ciclo de integración continua.
+* Se debe escanear el código por medio de SonarQube.
