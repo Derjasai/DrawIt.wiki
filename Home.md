@@ -73,4 +73,18 @@ Fuente | Estímulo | Artefacto | Ambiente | Respuesta | Medida de respuesta
 -- | -- | -- | -- | -- | --
 Usuario de la aplicación | Intento de acceder a alguna función de la cual no posee permisos | Las funciones especificadas para el creador de la partida | De ejecución | Denegar el acceso a la funcionalidad querida | Identificación del usuario que desea utilizar una función no   permitida
 
+# Decisiones arquitectónicas:
+1. Los productos de Microsoft Azure que usamos son:
+* Azure App Service: Para desplegar el proyecto, ya que es un servicio que hospeda aplicaciones web en el lenguaje deseado, y permite una ejecución fácil y escalable en diversos entornos.
+2. Azure Active Directory: Es un servicio de identidad que proporciona un inicio de sesión único, autenticación multifactorial y acceso condicional.
+* Se realizo una implementación de un estilo arquitectónico de API-REST.
+* Se utilizo el framework de Spring para la construcción de la aplicación con un patrón de MVN (Modelo - Vista - Controlador).
+* Se hizo uso de un modulo STOMP para el aprovechamiento y configuración de los tópicos, con el fin de garantizar el real-time en nuestro proyecto, mediante la arquitectura de publicador - subscritor.
+
+## Diagramas realizados:
+* Diagrama de componentes:
+* Diagrama de clases:
+* Diagrama de contexto:
+* Diagrama de despliegue:
+* Diagrama de actividades:
 
