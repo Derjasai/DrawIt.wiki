@@ -88,3 +88,11 @@ Usuario de la aplicación | Intento de acceder a alguna función de la cual no p
 * Diagrama de despliegue:
 * Diagrama de actividades:
 
+## Descripción de la arquitectura:
+Nuestro proyecto fue organizado en las siguientes capas:
+* Aplicación: Para esta utilizamos Java, Maven y Spring Boot.
+* Presentación: Para esta utilizamos HTML, CSS y JavaScript.
+
+## Conclusiones:
+Con esta aplicación estamos cumpliendo con los requerimientos principales, que son el uso de real-time y concurrencia. El primero se evidencia cuando el creador de la partida desea ver lo que esta haciendo cada uno de los participantes en ese momento, y el segundo se evidencia en la obtención de la pista.
+Para su funcionamiento correcto hacemos uso de diversos servicios cloud suministrados por Microsoft Azure, con el fin de brindarle una alta disponibilidad al usuario. Brindándole un uso seguro, para una buena experiencia usando la aplicación, por medio de las distintas tácticas de seguridad explicadas anteriormente.
